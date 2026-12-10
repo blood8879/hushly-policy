@@ -48,42 +48,55 @@
 <main>
 <header>
   <h1>Hushly Privacy Policy</h1>
-  <div class="muted">Last updated: 2026-09-25</div>
+  <div class="muted">Effective date: 2026-12-06 &middot; Last updated: 2026-12-06</div>
 </header>
 
-<p>Hushly (&ldquo;we&rdquo;, &ldquo;our&rdquo;) is a free Android application offering sleep and focus sounds, with an optional paid upgrade (Hushly Plus). This policy explains what data the app collects and how it is used.</p>
+<p>Hushly (&ldquo;we&rdquo;, &ldquo;our&rdquo;) is a free Android application offering sleep and focus sounds, with an optional paid upgrade (Hushly Plus). This policy explains what data the app collects, why, how long it is kept, and what choices you have.</p>
 
 <h2>1. Audience</h2>
 <p>Hushly is intended for users 13 years of age or older (parents and adults). It is <strong>not</strong> directed at children under 13. Although the app includes lullaby sounds parents may play for their children, the app itself is operated by an adult user.</p>
 
 <h2>2. Data the app collects directly</h2>
 <p>Hushly does not ask you to create an account or provide a name or email address. Payment for Hushly Plus is handled by Google Play (see below). We do not operate a server that stores your listening history. The third-party services below receive app and device data.</p>
-<p>The following data is stored only on the user&rsquo;s device via Android SharedPreferences:</p>
+<p>The following data is stored only on your device via Android SharedPreferences:</p>
 <ul>
   <li>Favorite and recently-played sound IDs</li>
   <li>Onboarding completion flag</li>
   <li>Sleep log (start/end times and sound IDs of Sleep and Twins sessions)</li>
   <li>Saved Twins mixes</li>
   <li>Whether Hushly Plus is active, the expiry time of an ad-free pass, and an app-launch counter</li>
+  <li>Your advertising and analytics consent choices</li>
+  <li>The analytics ID that Google Analytics for Firebase assigned while analytics was on, so you can copy it in <em>Settings &rsaquo; Privacy &rsaquo; Copy analytics ID</em> even after you turn analytics off (copying it sends nothing)</li>
 </ul>
-<p>These local preferences are not sent by Hushly to our server and are deleted when the app is uninstalled. Playback events described below are separately sent to Firebase Analytics.</p>
+<p>These local preferences are not sent by Hushly to our server and are deleted when the app is uninstalled. Playback events described below are separately sent to Google Analytics for Firebase.</p>
 
 <h2>3. Third-party services</h2>
 
-<h3>Firebase Analytics (App Usage)</h3>
-<p>Hushly uses Google Analytics for Firebase to measure app usage and investigate errors. The app sends events when it opens, when a sound starts or stops, when a timer completes, when an ad is shown (including the estimated ad revenue AdMob reports for that impression), when the Hushly Plus screen is viewed, when a purchase starts, completes, or fails, when a rewarded ad is offered or earned, and when an app error is recorded. Event details may include a sound ID and collection, playback or timer duration, ad format and revenue value, product ID and entry point, and a short error description or context. Sleep log contents are not sent. Firebase Analytics also collects basic app-usage and device information automatically, including an app-instance identifier. This information is transmitted to Google for analytics; it is not limited to the device. We do not intentionally send names or email addresses in these events. See <a href="https://policies.google.com/privacy" rel="noopener">Google&rsquo;s privacy policy</a>.</p>
+<h3>Google Analytics for Firebase (App Usage)</h3>
+<p>Hushly uses Google Analytics for Firebase to measure app usage and investigate errors. The app sends events when it opens, when a sound starts or stops, when a timer completes, when an ad is shown (including the estimated ad revenue AdMob reports for that impression), when the Hushly Plus screen is viewed, when a purchase starts, completes, or fails, when a rewarded ad is offered or earned, when the app asks for a review, and when an app error is recorded. Event details may include a sound ID and collection, playback or timer duration, ad format and revenue value, product ID and entry point, and a short error description or context. Sleep log contents are not sent.</p>
+<p>Firebase Analytics also collects some data automatically:</p>
+<ul>
+  <li>an app-instance identifier</li>
+  <li>the Android Advertising ID</li>
+  <li>approximate location (country or city level), derived from your IP address. Google states that it does not log or store the IP addresses of users in the EU, Switzerland, or the UK.</li>
+  <li>basic app-usage and device information, such as sessions, device model, OS version, and language</li>
+  <li>in-app purchase and subscription events</li>
+</ul>
+<p>This information is sent to Google for analytics. It does not stay on your device. We do not intentionally send names or email addresses in these events. See <a href="https://policies.google.com/privacy" rel="noopener">Google&rsquo;s privacy policy</a>.</p>
+<p><strong>Linked Google services.</strong> Our Firebase project is linked to a Google Analytics 4 property and to our Google AdMob account. Analytics events and AdMob ad data (such as impressions and ad revenue) are therefore combined in our Google Analytics reports. Google signals is turned off. Data sharing with other Google products and services is turned off.</p>
+<p><strong>Your analytics choice.</strong> If you are in the European Economic Area (EEA), the UK, or Switzerland, Google Analytics for Firebase does not store analytics identifiers on your device until you agree in the consent message shown when you first open the app. You can change your advertising and analytics choices at any time in <em>Settings &rsaquo; Privacy options</em>. In every region, you can turn off analytics at any time with the <em>Share usage statistics</em> switch in Settings. Turning it off stops new analytics events from being sent. It does not delete events already sent (see section 4).</p>
 
 <h3>Google AdMob (Advertising)</h3>
 <p>Hushly displays ads through Google AdMob. AdMob may collect:</p>
 <ul>
-  <li>Advertising ID (resettable by the user in Android system settings)</li>
-  <li>Approximate (non-precise) location derived from IP</li>
+  <li>Advertising ID and app set ID (the Advertising ID can be reset or deleted in Android system settings)</li>
+  <li>Approximate (non-precise) location derived from your IP address</li>
   <li>Device information (model, OS version, language)</li>
   <li>Ad interaction data</li>
-  <li>Diagnostic and app interaction information</li>
+  <li>Diagnostic and app interaction information, including crash logs related to the ads SDK</li>
 </ul>
-<p>AdMob uses this information to serve and measure ads. See Google&rsquo;s policy at <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a>.</p>
-<p>For users in the European Economic Area (EEA), UK, and Switzerland, Hushly requests consent for personalized advertising via Google&rsquo;s User Messaging Platform (UMP) before AdMob is initialized.</p>
+<p>AdMob uses this information to serve and measure ads and to prevent fraud. See Google&rsquo;s policy at <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a>.</p>
+<p>For users in the European Economic Area (EEA), the UK, and Switzerland, Hushly asks for consent to personalised advertising through Google&rsquo;s User Messaging Platform (UMP) before AdMob is initialised. If you do not consent, AdMob may still show non-personalised ads.</p>
 <p>Hushly configures AdMob requests with:</p>
 <ul>
   <li><code>tagForChildDirectedTreatment</code> = unspecified (the app targets ages 13 and older)</li>
@@ -91,29 +104,55 @@
 </ul>
 
 <h3>Google Play Billing (Hushly Plus)</h3>
-<p>Hushly Plus is an optional paid upgrade sold through Google Play. Payments are processed entirely by Google Play; Hushly never receives your card or other payment details. To check whether Plus is active, the app asks Google Play on your device which Hushly products your Google account owns and stores a yes/no flag locally. Purchase events (product ID, entry point, success or failure) are sent to Firebase Analytics as described above. See <a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play&rsquo;s terms</a>.</p>
+<p>Hushly Plus is an optional paid upgrade sold through Google Play. Payments are processed entirely by Google Play. Hushly never receives your card or other payment details. To check whether Plus is active, the app asks Google Play on your device which Hushly products your Google account owns and stores a yes/no flag locally. Purchase events (product ID, entry point, success or failure) are sent to Firebase Analytics as described above. See <a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play&rsquo;s terms</a>.</p>
 
 <h3>Firebase Remote Config</h3>
-<p>Hushly downloads configuration values from Firebase Remote Config (for example, how often ads may appear and quiet-hour settings). Firebase uses the app-instance identifier to deliver these values and may use it for A/B experiments.</p>
+<p>Hushly downloads configuration values from Firebase Remote Config (for example, how often ads may appear and quiet-hour settings). To do this, Firebase uses a Firebase installation identifier and basic information such as country, language, time zone, and OS version. It may also use this information for A/B experiments.</p>
 
 <h3>Google Mobile Services</h3>
-<p>AdMob relies on Google Play services, which may collect diagnostic data per Google&rsquo;s privacy policy linked above.</p>
+<p>AdMob relies on Google Play services, which may collect diagnostic data under Google&rsquo;s privacy policy linked above.</p>
+
+<h3>Legal bases (EEA, UK, and Switzerland)</h3>
+<p>We rely on these legal bases under the GDPR (and the UK GDPR):</p>
+<ul>
+  <li><strong>Analytics (Google Analytics for Firebase):</strong> your consent (Art. 6(1)(a)).</li>
+  <li><strong>Personalised ads (AdMob):</strong> your consent (Art. 6(1)(a)).</li>
+  <li><strong>Non-personalised ads, ad measurement, and fraud prevention (AdMob):</strong> our legitimate interest in offering a free, ad-supported app and keeping ads safe (Art. 6(1)(f)). Where storing or reading information on your device requires consent, we ask for it.</li>
+  <li><strong>Remote Config and checking your Hushly Plus purchase:</strong> necessary to provide the app and the upgrade you asked for (Art. 6(1)(b)).</li>
+  <li><strong>Answering your requests and keeping records of them:</strong> our legal obligations (Art. 6(1)(c)).</li>
+</ul>
+
+<h3>How long data is kept</h3>
+<ul>
+  <li><strong>Google Analytics:</strong> event-level data is kept for 2 months. User-level data is kept for 14 months after your last activity in the app. After that, it is deleted from detailed reports. Aggregated reports may be kept longer.</li>
+  <li><strong>Google AdMob:</strong> Google keeps advertising data for the periods described in its own policies (<a href="https://policies.google.com/technologies/retention" rel="noopener">policies.google.com/technologies/retention</a>).</li>
+  <li><strong>Data on your device:</strong> kept until you uninstall the app.</li>
+  <li><strong>Emails you send us:</strong> kept as long as needed to answer you.</li>
+</ul>
+
+<h3>International transfers</h3>
+<p>Google may process data in the United States and in other countries outside the EEA. Google states that it relies on safeguards such as the EU-U.S. Data Privacy Framework and the European Commission&rsquo;s Standard Contractual Clauses for these transfers.</p>
 
 <h2>4. User rights</h2>
 <ul>
-  <li>You can reset your Advertising ID or opt out of personalized ads from <em>Android Settings &rarr; Google &rarr; Ads</em>.</li>
-  <li>For EEA / UK / Swiss users, the advertising consent form is shown when Google determines it is required. The app does not currently provide a control to reopen it. This form concerns advertising; it does not control Firebase Analytics collection.</li>
-  <li>To remove locally stored preferences, uninstall Hushly. Uninstalling does not by itself erase analytics or advertising data already sent to Google. For questions or a data deletion request, email us at the contact address below; we will review the request and available Google data controls. This app has no account-based deletion feature.</li>
+  <li>You can reset or delete your Advertising ID, or opt out of personalised ads, in <em>Android Settings &rarr; Google &rarr; Ads</em> (the path may differ by device).</li>
+  <li>In the EEA, UK, and Switzerland, you can review or withdraw your advertising and analytics consent at any time in <em>Settings &rsaquo; Privacy options</em>. Withdrawing consent is as easy as giving it and does not affect processing done before.</li>
+  <li>If you are in the EEA, UK, or Switzerland, you have the right to access, correct, and delete your personal data, to restrict or object to its processing, to data portability, and to withdraw consent at any time.</li>
+  <li>You can complain to your data protection authority. For example: in Italy, the Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it" rel="noopener">garanteprivacy.it</a>); in Poland, the President of the Personal Data Protection Office, UODO (<a href="https://uodo.gov.pl" rel="noopener">uodo.gov.pl</a>).</li>
+  <li>To remove locally stored data, uninstall Hushly. Uninstalling does not erase analytics or advertising data already sent to Google.</li>
+  <li>For questions or a data deletion request, email us at the contact address in section 7. We will answer within one month. This app has no accounts, so to help us find your analytics data, copy the analytics ID with <em>Settings &rsaquo; Privacy &rsaquo; Copy analytics ID</em> and include it in your email. We will then use the deletion tools Google provides to us.</li>
 </ul>
 
 <h2>5. Children</h2>
 <p>Hushly is not for children under 13. We do not knowingly collect data from children. If we learn we have inadvertently received data from a child under 13, we will delete it.</p>
+<p>In some EEA countries, only users above a national age can give consent for analytics and personalised ads on their own (for example, 14 in Italy and 16 in Poland). Users below that age should ask a parent before agreeing.</p>
 
 <h2>6. Changes</h2>
-<p>We may update this policy. The &ldquo;Last updated&rdquo; date at the top reflects the latest revision.</p>
+<p>We may update this policy. The &ldquo;Last updated&rdquo; date at the top shows the latest revision. If we make important changes, we will also note them in the app&rsquo;s release notes.</p>
 
 <h2>7. Contact</h2>
-<p>Questions: <a href="mailto:blood8879@gmail.com">blood8879@gmail.com</a></p>
+<p>Data controller: Hushly (the developer of the Hushly app). We have not appointed a data protection officer.</p>
+<p>Questions and data requests: <a href="mailto:blood8879@gmail.com">blood8879@gmail.com</a></p>
 
 <footer>
   &copy; 2026 Hushly. Hosted on GitHub Pages.
